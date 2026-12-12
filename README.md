@@ -38,6 +38,13 @@ Mỗi chương dài 12 trang, có trạm nghỉ và các câu đố ẩn chỉ h
 | ![Trùm báo đòn](images/03_tran_trum_bao_don.png) | ![Trận trùm](images/04_tran_trum.png) |
 | ![Câu đố chèn chữ](images/05_cau_do_chen_chu.png) | ![Cây kỹ năng](images/06_cay_ky_nang.png) |
 
+## Tài liệu thiết kế
+
+| Tài liệu | Đọc | PDF |
+|---|---|---|
+| Game Pitch | [Pitch_SauSachSuaSai.md](docs/Pitch_SauSachSuaSai.md) | [PDF](docs/Pitch_SauSachSuaSai.pdf) |
+| GDD (bản portfolio) | [GDD_SauSachSuaSai_portfolio.md](docs/GDD_SauSachSuaSai_portfolio.md) | [PDF](docs/GDD_SauSachSuaSai_portfolio.pdf) |
+
 ## Cách chơi
 
 | Phím | Việc |
