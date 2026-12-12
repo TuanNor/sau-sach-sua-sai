@@ -1,3 +1,5 @@
+<p align="center"><b>Tiếng Việt</b> · <a href="README.en.md">English</a></p>
+
 <p align="center"><img src="images/icon.png" width="128" alt="Biểu tượng Sâu Sách Sửa Sai"></p>
 
 <h1 align="center">Sâu Sách Sửa Sai</h1>
